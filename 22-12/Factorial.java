@@ -13,5 +13,5 @@ public class Factorial{
      int n = sc.nextInt(); 
        
      System.out.println(fac(n));
-    }
+    } //regex101
 }

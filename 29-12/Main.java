@@ -1,9 +1,14 @@
 import java.util.*;
+class NotFound extends Exception{
+    NotFound(String m){
+        super(m);
+    }
+}
 class Main{
 
     static void age(int n ) throws Exception{
         if(n<18){
-            throw new Exception("not eligible");
+            throw new NotFound("not eligible");
         }else{
             System.out.print("eligible");
         }
